@@ -4,3 +4,8 @@ dist/
 
 
 /public/3d/viewer/
+
+# Kliendi failid ja Blenderi tööfailid – ei lähe avalikku reposse
+/ssc/
+/export/
+*:Zone.Identifier
